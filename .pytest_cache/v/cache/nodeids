@@ -1,0 +1,5 @@
+[
+  "tests/test_scanner.py::test_base64_url_encode",
+  "tests/test_scanner.py::test_get_file_report_success",
+  "tests/test_scanner.py::test_parse_stats"
+]

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+env/
+
+# Логи и временные файлы
+*.log
+*.tmp
+
+# Секреты
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
